@@ -19,5 +19,5 @@ cd <원하시는 폴더>
 ```
 
 저는 여기서 `/Users/bohuim/Documents/`에 받도록 하겠습니다.
-![iterm_cd](https://imgur.com/a/2RNWi)
+![iterm_cd](https://i.imgur.com/PfaxQRS.png)
 
