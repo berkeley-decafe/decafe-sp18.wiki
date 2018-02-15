@@ -19,8 +19,8 @@ English
 cd <원하시는 폴더>
 ```
 
-저는 여기서 `/Users/bohuim/Documents/`에 받도록 하겠습니다.  
-<img src="https://i.imgur.com/PfaxQRS.png" alt="iterm cd" height="400" />
+저는 여기서 `/Users/bohuim/Desktop/`에 받도록 하겠습니다.  
+<img src="https://i.imgur.com/8Jw7dnO.png" alt="iterm cd" height="400" />
 
 리포의 링크를 따와서  
 <img src="https://i.imgur.com/yM3Q9wL.png" alt="Get github repo link" height="300" />
